@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="DataProviders.ProgramFromExcel"/>
+      <class name="Basics.CreatingDependency"/>
+      <class name="TestingFeatures.TestCase1"/>
+      <class name="Basics.Launch"/>
+      <class name="DataProviders.DataProvidersAndDDT"/>
+      <class name="Basics.IgnoreTestScript"/>
+      <class name="Basics.TestNgMainMethod"/>
+      <class name="DataDrivenTesting.ReadProperties"/>
+      <class name="DataProviders.DifferentData"/>
+      <class name="ExcelSheet.ReadFromExcel"/>
+      <class name="DataProviders.DataProvidersAndDDTDynamically"/>
+      <class name="DataDrivenTesting.RealTimeProperties"/>
+      <class name="Basics.Priorizaton"/>
+      <class name="Basics.TestCase1"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
